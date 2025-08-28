@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="background">#D0E9D0</color>
+    <color name="button">#759F63</color>
+    <color name="orange">#F7D0352B</color>
+    <color name="ash">#EBEBEB</color>
+    <color name="goldern">#FFD700</color>
+    <color name="lightash">#6C6C6C</color>
+    <color name="button2">#D9D9D9</color>
+    <color name="navbackground">#F5F5F5</color>
+    <color name="nav_background">#356621</color>
+    <color name="nav_icon_color">#FFFFFF</color>
+    <color name="nav_text_color">#FFFFFF</color>
+    <color name="nav_selected_icon_color">#BBFFBB</color>
+    <color name="nav_selected_text_color">#BBFFBB</color>
+    <color name="your_accent_color">#FF6200EE</color>
+    <color name="your_secondary_color">#E5D6FF</color>
+
+</resources>
